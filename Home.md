@@ -25,7 +25,7 @@
 > ![Absolute modules](https://miro.medium.com/max/2000/0*1yJwWYZ17sgt3MmI.png)
 Source: https://medium.com/weekly-webtips/absolute-imports-and-module-path-aliases-are-a-game-changer-1f89ee798fb5
 
-Setting the `baseUrl` in the `compilerOptions` won't be enough for React Native. We will need to add a `package.json` file to each folder we're trying to turn into an absolute module. 
+Setting the `baseUrl` in the `compilerOptions` from `tsconfig.json` won't be enough for React Native. We will need to add a `package.json` file to each folder we're trying to turn into an absolute module. 
 
 Example:
 ```javascript
