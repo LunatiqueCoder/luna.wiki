@@ -25,7 +25,7 @@
 > ![Absolute modules](https://miro.medium.com/max/2000/0*1yJwWYZ17sgt3MmI.png)
 Source: https://medium.com/weekly-webtips/absolute-imports-and-module-path-aliases-are-a-game-changer-1f89ee798fb5
 
-Setting the `baseUrl` in the `compilerOptions` from `tsconfig.json` won't be enough for React Native. We will need to add a `package.json` file to each folder we're trying to turn into an absolute module. 
+Setting the `baseUrl: 'src'` in the `compilerOptions` from `tsconfig.json` won't be enough for React Native. We will need to add a `package.json` file with a `name` property to each folder from `src` we're trying to turn into an absolute module. 
 
 Example:
 ```javascript
@@ -42,6 +42,22 @@ BONUS: Add a `main` property to resolve to another file other than `index.ts`
   "main": [file path within folder]
 }
 ```
-
 </details>
 
+<details>
+ <summary>Type Roots</summary>
+  
+> By default all visible ”`@types`” packages are included in your compilation. Packages in `node_modules/@types` of any enclosing folder are considered visible. For example, that means packages within `./node_modules/@types/`, `../node_modules/@types/`, `../../node_modules/@types/`, and so on.
+
+If `typeRoots` is specified, only packages under `typeRoots` will be included. For example:
+
+```javascript
+{
+  "compilerOptions": {
+    "typeRoots": ["./typings", "./vendor/types"]
+  }
+}
+```
+This config file will include all packages under `./typings` and `./vendor/types`, and no packages from `./node_modules/@types`. All paths are relative to the `tsconfig.json`.
+</details>
+More information: https://www.typescriptlang.org/tsconfig
