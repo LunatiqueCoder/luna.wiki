@@ -10,7 +10,7 @@
 
 > Running React Native on web would not be possible without `react-native-web` and we thank its contributors for doing such a great job, however their documentation mainly shows you how to add React Native to a web project, when in fact, it's actually easier to bring the web into a React Native project!
 
-> For demonstration purposes, you can follow [this tutorial by Aurelio Merenda](https://aureliomerenda.medium.com/create-a-native-web-app-with-react-native-web-419acac86b82). However, later in development you might need to access webpack configuration. In order to do so without ejecting, `🌒 Luna` is using [react-app-rewired](https://github.com/timarney/react-app-rewired) and [customize-cra (customize create-react-app)](https://github.com/arackaf/customize-cra).
+> For demonstration purposes, you can follow [this tutorial by Aurelio Merenda](https://aureliomerenda.medium.com/create-a-native-web-app-with-react-native-web-419acac86b82). However, later in development you might need to access webpack configuration. In order to do so without ejecting, `🌒 Luna` is using [CRACO](https://github.com/gsoft-inc/craco)(Create-React-App Configuration Override).
 
 ### [React Navigation](https://reactnavigation.org/) and [React Native Vector Icons](https://github.com/oblador/react-native-vector-icons)
 
