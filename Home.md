@@ -18,28 +18,3 @@
 
 ### [TypeScript](https://www.typescriptlang.org/)
 > TypeScript is a strongly typed programming language that builds on JavaScript, giving you better tooling at any scale, that's why I chose to build `🌒 Luna` starting from [react-native-template-typescript](https://github.com/react-native-community/react-native-template-typescript)
-
-<details>
- <summary>Absolute modules</summary>
-  
-> ![Absolute modules](https://miro.medium.com/max/2000/0*1yJwWYZ17sgt3MmI.png)
-Source: https://medium.com/weekly-webtips/absolute-imports-and-module-path-aliases-are-a-game-changer-1f89ee798fb5
-
-Following the above tutorial won't be enough for React Native. We will need to add a `package.json` file with a `name` property to each folder we're trying to use as an absolute module. 
-
-Example:
-```javascript
-{
-  "name": [folder name],
-  "private": true
-}
-```
-BONUS: Add a `main` property to resolve to another file other than `index.ts`
-```javascript
-{
-  "name": [folder name],
-  "private": true
-  "main": [file path within folder]
-}
-```
-</details>
